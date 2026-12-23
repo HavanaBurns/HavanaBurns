@@ -1,16 +1,24 @@
-## Hi there 👋
+# Morning, I'm HavanaBurns 🧪
 
-<!--
-**HavanaBurns/HavanaBurns** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie hacker who loves podcasts and woodworking
 
-Here are some ideas to get you started:
+I'm a indie hacker. Keep it simple. Writing from Vilnius.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Quick intro
+
+- 🗣️ Learning Bulgarian
+- 🌱 Learning Estonian and Lithuanian
+- 🔭 Currently building a home lab setup
+
+## Interests
+
+- side projects
+- Linux
+
+## Toolbox
+
+- `Zig`
+- `Java`
+- `C++`
+- `Rust`
+- `TypeScript`
